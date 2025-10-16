@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 40px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #2b4c7e;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 40px auto;
+  max-width: 800px;
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.avatar {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #87ceeb;
+  margin-bottom: 20px;
+}
+
+.info {
+  text-align: left;
+  max-width: 600px;
+}
+
+.info h2 {
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+.social {
+  margin: 40px 0;
+}
+
+.button {
+  display: inline-block;
+  background: linear-gradient(45deg, #ff6f91, #ff9671);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: linear-gradient(45deg, #ff9671, #ffc75f);
+  transform: scale(1.05);
+}
+
+.gallery {
+  background: linear-gradient(120deg, #f6d365, #fda085);
+  padding: 50px 20px;
+  color: white;
+}
+
+.gallery h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.photo-grid img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo-grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+footer {
+  background: rgba(255,255,255,0.8);
+  padding: 20px;
+  font-size: 0.9em;
+  color: #555;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.05);
+}
